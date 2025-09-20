@@ -3,9 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Form Validation</title>
 </head>
 <body>
-    
+    <div class="header">
+        <h1 class="logo">Big Logo</h1>
+        <nav class="navbar">
+            <p class="nav">Home</p>
+            <p class="nav">About</p>
+            <p class="nav">Contact</p>
+        </nav>
+    </div>
+    <div class="content">
+        <div class="container">
+            <form novalidate action="#" method="get">
+                <div class="row">
+                    <label for="emailInput">Email Address: </label>
+                    <input type="email" id="emailInput" name="userEmail" required>
+                    <p class="emailErrorMsg"></p>
+                </div>
+
+                <div class="row">
+                    <label for="countryInput">Country: </label>
+                    <input type="text" id="countryInput" name="userCountry" required>
+                    <p class="countryErrorMsg"></p>
+                </div>
+
+                <div class="row">
+                    <label for="postalCodeInput">Postal Code: </label>
+                    <input type="text" id="postalCodeInput" name="userPostalCode">
+                    <p class="postalCodeErrorMsg"></p>
+                </div>
+
+                <div class="row">
+                    <label for="passwordInput">Password: </label>
+                    <input type="password" id="passwordInput" name="userPass1" required>
+                    <p class="passwordErrorMsg"></p>
+                </div>
+
+                <div class="row">
+                    <label for="passwordConfirm">Confirm Password: </label>
+                    <input type="password" id="passwordConfirm" name="userPass2" required>
+                    <p class="passwordConfirmErrorMsg"></p>
+                </div>
+            </form>
+        </div>
+    </div>
 </body>
 </html>
