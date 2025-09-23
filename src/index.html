@@ -16,35 +16,35 @@
     </div>
     <div class="content">
         <div class="container">
-            <form novalidate action="#" method="get">
+            <form novalidate action="#" method="get" id="userForm">
                 <div class="row">
                     <label for="emailInput">Email Address: </label>
                     <input type="email" id="emailInput" name="userEmail" required>
-                    <p class="emailErrorMsg"></p>
+                    <p class="emailErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="countryInput">Country: </label>
                     <input type="text" id="countryInput" name="userCountry" required>
-                    <p class="countryErrorMsg"></p>
+                    <p class="countryErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="postalCodeInput">Postal Code: </label>
-                    <input type="text" id="postalCodeInput" name="userPostalCode">
-                    <p class="postalCodeErrorMsg"></p>
+                    <input type="number" id="postalCodeInput" name="userPostalCode">
+                    <p class="postalCodeErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="passwordInput">Password: </label>
                     <input type="password" id="passwordInput" name="userPass1" required>
-                    <p class="passwordErrorMsg"></p>
+                    <p class="passwordErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="passwordConfirm">Confirm Password: </label>
                     <input type="password" id="passwordConfirm" name="userPass2" required>
-                    <p class="passwordConfirmErrorMsg"></p>
+                    <p class="passwordConfirmErrorMsg" aria-live="polite"></p>
                 </div>
             </form>
         </div>

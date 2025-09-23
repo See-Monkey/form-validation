@@ -37,7 +37,17 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ============ global ============ */
 :root {
-  
+  --black: #222223;
+  --gray: #838386;
+  --silver: #c1c1c0;
+  --white: #fffffa;
+  --d-green: #0d3d42;
+  --green: #0d5c63;
+  --teal: #247b7b;
+  --l-teal: #44a1a0;
+  --blue: #78cdd7;
+  --red: #ae1c2a;
+  --l-red: #c44955;    
 }
 
 body {
