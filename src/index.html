@@ -31,19 +31,19 @@
 
                 <div class="row">
                     <label for="postalCodeInput">Postal Code: </label>
-                    <input type="number" id="postalCodeInput" name="userPostalCode">
+                    <input type="text" pattern="[0-9]{5}" id="postalCodeInput" name="userPostalCode" required>
                     <p class="postalCodeErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="passwordInput">Password: </label>
-                    <input type="password" id="passwordInput" name="userPass1" required>
+                    <input type="password" minlength="8" id="passwordInput" name="userPass1" required>
                     <p class="passwordErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="passwordConfirm">Confirm Password: </label>
-                    <input type="password" id="passwordConfirm" name="userPass2" required>
+                    <input type="password" minlength="8" id="passwordConfirm" name="userPass2" required>
                     <p class="passwordConfirmErrorMsg" aria-live="polite"></p>
                 </div>
             </form>
