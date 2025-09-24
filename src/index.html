@@ -16,36 +16,37 @@
     </div>
     <div class="content">
         <div class="container">
-            <form novalidate action="#" method="get" id="userForm">
+            <form novalidate action="#" method="post" id="userForm">
                 <div class="row">
                     <label for="emailInput">Email Address: </label>
-                    <input type="email" id="emailInput" name="userEmail" required>
+                    <input type="email" id="emailInput" name="userEmail" required placeholder="name@example.com">
                     <p class="emailErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="countryInput">Country: </label>
-                    <input type="text" id="countryInput" name="userCountry" required>
+                    <input type="text" id="countryInput" name="userCountry" required placeholder="Ex: United States">
                     <p class="countryErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="postalCodeInput">Postal Code: </label>
-                    <input type="text" pattern="[0-9]{5}" id="postalCodeInput" name="userPostalCode" required>
+                    <input type="text" pattern="[0-9]{5}" id="postalCodeInput" name="userPostalCode" required placeholder="01234">
                     <p class="postalCodeErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="passwordInput">Password: </label>
-                    <input type="password" minlength="8" id="passwordInput" name="userPass1" required>
+                    <input type="password" minlength="8" id="passwordInput" name="userPass1" required placeholder="8 character minimum">
                     <p class="passwordErrorMsg" aria-live="polite"></p>
                 </div>
 
                 <div class="row">
                     <label for="passwordConfirm">Confirm Password: </label>
-                    <input type="password" minlength="8" id="passwordConfirm" name="userPass2" required>
+                    <input type="password" minlength="8" id="passwordConfirm" name="userPass2" required placeholder="confirm password">
                     <p class="passwordConfirmErrorMsg" aria-live="polite"></p>
                 </div>
+                <button id="submitBtn" type="submit">Submit</button>
             </form>
         </div>
     </div>
